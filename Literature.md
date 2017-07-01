@@ -11,3 +11,8 @@ simulator for multi-unmanned aerial
 vehicle local planning
 Yuchao Hu and Wei Meng
 
+ 
+ROS+unity: An efficient high-fidelity 3D multi-UAV navigation and control simulator in GPS-denied environments
+Wei Meng; Yuchao Hu; Jiaxin Lin; Feng Lin; Rodney Teo
+IECON 2015 - 41st Annual Conference of the IEEE Industrial Electronics Society
+DOI: 10.1109/IECON.2015.7392488
