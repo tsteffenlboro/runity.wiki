@@ -16,3 +16,8 @@ ROS+unity: An efficient high-fidelity 3D multi-UAV navigation and control simula
 Wei Meng; Yuchao Hu; Jiaxin Lin; Feng Lin; Rodney Teo
 IECON 2015 - 41st Annual Conference of the IEEE Industrial Electronics Society
 DOI: 10.1109/IECON.2015.7392488
+
+From ROS to unity: Leveraging robot and virtual environment middleware for immersive teleoperation
+R. Codd-Downey; P. Mojiri Forooshani; A. Speers; H. Wang; M. Jenkin
+2014 IEEE International Conference on Information and Automation (ICIA)
+Pages: 932 - 936, DOI: 10.1109/ICInfA.2014.6932785
