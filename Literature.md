@@ -21,3 +21,25 @@ From ROS to unity: Leveraging robot and virtual environment middleware for immer
 R. Codd-Downey; P. Mojiri Forooshani; A. Speers; H. Wang; M. Jenkin
 2014 IEEE International Conference on Information and Automation (ICIA)
 Pages: 932 - 936, DOI: 10.1109/ICInfA.2014.6932785
+
+https://tams.informatik.uni-hamburg.de/lehre/2016ws/seminar/ir/doc/slides/DanialBagheri-ROS_and_Unity.pdf
+
+GitHub - michaeljenkin/unityros: a unity ros tool
+https://github.com/michaeljenkin/unityros
+
+a unity ros tool. Contribute to unityros development by creating an account on GitHub.
+GitHub - MathiasCiarlo/ROSBridgeLib: A Unity ROS tool
+https://github.com/MathiasCiarlo/ROSBridgeLib
+
+A Unity ROS tool. Contribute to ROSBridgeLib development by creating an account on GitHub.
+ROS.NET_Unity/UnityROS.NETHack at master · uml-robotics/ROS ...
+https://github.com/uml-robotics/ROS.NET_Unity/tree/master/UnityROS.NETHack
+
+ROS.NET_Unity - A wrapper around ROS.NET to create precompiled Unity plugin DLLs for use in Unity scripts.
+GitHub - uml-robotics/ROS.NET_Unity: A wrapper around ROS.NET to ...
+https://github.com/uml-robotics/ROS.NET_Unity
+
+UnityROS.NETHack · Update project file path and update submodule to one that plays more … a year ago .gitignore · Ignore COPY_TO_UNITY_PROJECT ...
+Home · michaeljenkin/unityros Wiki · GitHub
+https://github.com/michaeljenkin/unityros/wiki
+
